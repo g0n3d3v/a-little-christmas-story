@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#25345c" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="data:," />
+    <title>A Little Christmas Story</title>
+    <script type="module" crossorigin src="./assets/index-Bm9UzYHs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BbZR1e6i.css">
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <canvas id="snapshot" aria-hidden="true"></canvas>
+    <div id="pinch" aria-hidden="true"><i></i><i></i></div>
+    <div id="caption" aria-live="polite"></div>
+    <button id="mute" type="button" aria-label="Mute sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" />
+        <path class="wave" d="M15 9.2a4 4 0 0 1 0 5.6M17.6 6.8a7.4 7.4 0 0 1 0 10.4" />
+        <path class="cross" d="M15.5 9.5l5 5M20.5 9.5l-5 5" />
+      </svg>
+    </button>
+    <button id="closer" type="button" aria-label="Zoom in" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>
+    </button>
+    <button id="start" class="cover" type="button">
+      <span class="title">A Little<br />Christmas Story</span>
+      <span class="sub">Tap to begin</span>
+    </button>
+    <div id="end" class="cover" hidden>
+      <!-- Texte setzt erst der letzte Part, damit hier nichts verraten wird. -->
+      <div><span id="end-title" class="title"></span><p id="end-line"></p></div>
+      <button id="again" type="button">Play again</button>
+    </div>
+    <div id="fade"></div>
+  </body>
+</html>
